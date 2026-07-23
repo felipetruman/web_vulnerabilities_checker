@@ -9,7 +9,7 @@
   "author": "Abel Purnwasy",
   "license": "Apache-2.0",
   "dependencies": {
-    "axios": "^1.2.1",
+    "axios": "^1.18.0",
     "cheerio": "^1.0.0-rc.12"
   }
 }
